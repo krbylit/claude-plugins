@@ -1,0 +1,51 @@
+{
+  "name": "spec-gen",
+  "version": "0.1.0",
+  "description": "Spec Refinement Orchestrator — enforces a guided, one-step-at-a-time specification refinement workflow that converts a vague idea into an implementation-grade spec before any code is written.",
+  "author": {
+    "name": "Kirby Little"
+  },
+  "keywords": [
+    "spec",
+    "requirements",
+    "refinement",
+    "planning",
+    "orchestrator"
+  ],
+  "mcpServers": {
+    "sequential-thinking": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"],
+      "env": {}
+    },
+    "filesystem": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem"],
+      "env": {}
+    },
+    "fetch": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@kazuph/mcp-fetch"],
+      "env": {}
+    },
+    "notion": {
+      "type": "http",
+      "url": "https://mcp.notion.com/mcp"
+    },
+    "websearch": {
+      "command": "npx",
+      "args": ["websearch-mcp"],
+      "environment": {
+        "API_URL": "http://localhost:3001",
+        "MAX_SEARCH_RESULT": "5"
+      },
+      "slack": {
+        "type": "http",
+        "url": "https://mcp.slack.com/mcp"
+      }
+    }
+  }
+}

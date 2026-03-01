@@ -1,0 +1,11 @@
+{
+  "name": "kirby-marketplace",
+  "owner": { "name": "Kirby Little" },
+  "plugins": [
+    {
+      "name": "spec-gen",
+      "source": "./plugins/spec-gen",
+      "description": "Generate specs with refinement process and research from Notion, Slack, and web."
+    }
+  ]
+}
