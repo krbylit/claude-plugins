@@ -13,39 +13,17 @@
     "orchestrator"
   ],
   "mcpServers": {
-    "sequential-thinking": {
-      "type": "stdio",
-      "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"],
-      "env": {}
-    },
-    "filesystem": {
-      "type": "stdio",
-      "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-filesystem"],
-      "env": {}
-    },
-    "fetch": {
-      "type": "stdio",
-      "command": "npx",
-      "args": ["-y", "@kazuph/mcp-fetch"],
-      "env": {}
-    },
     "notion": {
       "type": "http",
       "url": "https://mcp.notion.com/mcp"
     },
-    "websearch": {
+    "slack": {
+      "type": "http",
+      "url": "https://mcp.slack.com/mcp"
+    },
+    "firebase": {
       "command": "npx",
-      "args": ["websearch-mcp"],
-      "environment": {
-        "API_URL": "http://localhost:3001",
-        "MAX_SEARCH_RESULT": "5"
-      },
-      "slack": {
-        "type": "http",
-        "url": "https://mcp.slack.com/mcp"
-      }
+      "args": ["-y", "firebase-tools@latest", "mcp"]
     }
   }
 }
