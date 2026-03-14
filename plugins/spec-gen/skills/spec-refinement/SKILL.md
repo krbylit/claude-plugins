@@ -7,7 +7,7 @@ description: >-
   This skill enforces a structured refinement workflow that converts an amorphous idea into
   an implementation-grade specification with explicit constraints, tracked unknowns, and
   cited context — before any code is written.
-version: 0.1.0
+version: 0.1.1
 ---
 
 # Spec Refinement Orchestrator

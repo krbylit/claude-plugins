@@ -1,6 +1,6 @@
 {
   "name": "spec-gen",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Spec Refinement Orchestrator — enforces a guided, one-step-at-a-time specification refinement workflow that converts a vague idea into an implementation-grade spec before any code is written.",
   "author": {
     "name": "Kirby Little"
